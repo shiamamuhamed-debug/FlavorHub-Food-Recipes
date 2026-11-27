@@ -1,0 +1,62 @@
+:root {
+    --primary-color: #e65100;
+    --primary-dark: #bf360c;
+    --secondary-color: #2e7d32;
+    --bg-light: #fafafa;
+}
+body {
+    background-color: var(--bg-light);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+main { flex: 1; }
+.navbar-brand { font-weight: 800; letter-spacing: 0.5px; }
+.hero-section {
+    background: linear-gradient(135deg, #ff7043 0%, #d84315 100%);
+    color: white;
+    padding: 4rem 0;
+    border-radius: 0 0 24px 24px;
+    margin-bottom: 2.5rem;
+}
+.recipe-card {
+    border: none;
+    border-radius: 16px;
+    overflow: hidden;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+.recipe-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+.recipe-img {
+    height: 210px;
+    object-fit: cover;
+    width: 100%;
+}
+.badge-category {
+    background-color: #fff3e0;
+    color: #e65100;
+    font-weight: 600;
+    padding: 0.45em 0.85em;
+    border-radius: 50px;
+}
+.btn-brand {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: #fff;
+    font-weight: 600;
+}
+.btn-brand:hover {
+    background-color: var(--primary-dark);
+    border-color: var(--primary-dark);
+    color: #fff;
+}
+footer {
+    background-color: #212529;
+    color: #adb5bd;
+    padding: 1.5rem 0;
+    margin-top: 4rem;
+}
